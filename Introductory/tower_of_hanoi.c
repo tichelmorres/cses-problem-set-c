@@ -1,3 +1,11 @@
+//=============================================================================
+// Copyright (C) 2026 Michel Torres.  All rights reserved.
+//
+// File: tower_of_hanoi.c
+//
+// Link: https://cses.fi/problemset/task/2165
+//=============================================================================
+
 #include <stdio.h>
 
 void hanoi(int n, int start, int end) {

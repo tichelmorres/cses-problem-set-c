@@ -1,3 +1,11 @@
+//=============================================================================
+// Copyright (C) 2026 Michel Torres.  All rights reserved.
+//
+// File: number_spiral.c
+//
+// Link: https://cses.fi/problemset/task/1071
+//=============================================================================
+
 #include <stdio.h>
 #include <stdlib.h>
 

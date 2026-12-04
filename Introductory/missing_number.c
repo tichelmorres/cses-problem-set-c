@@ -1,3 +1,11 @@
+//=============================================================================
+// Copyright (C) 2026 Michel Torres.  All rights reserved.
+//
+// File: missing_number.c
+//
+// Link: https://cses.fi/problemset/task/1083
+//=============================================================================
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

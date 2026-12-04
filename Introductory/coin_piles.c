@@ -1,3 +1,10 @@
+//=============================================================================
+// Copyright (C) 2026 Michel Torres.  All rights reserved.
+//
+// File: coin_piles.c
+//
+// Link: https://cses.fi/problemset/task/1754
+//=============================================================================
 
 #include <stdio.h>
 

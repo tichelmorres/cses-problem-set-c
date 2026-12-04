@@ -1,3 +1,11 @@
+//=============================================================================
+// Copyright (C) 2026 Michel Torres.  All rights reserved.
+//
+// File: weird_algorithm.c
+//
+// Link: https://cses.fi/problemset/task/1068
+//=============================================================================
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

@@ -1,3 +1,11 @@
+//=============================================================================
+// Copyright (C) 2026 Michel Torres.  All rights reserved.
+//
+// File: two_sets.c
+//
+// Link: https://cses.fi/problemset/task/1092
+//=============================================================================
+
 #include <stdio.h>
 
 typedef unsigned long long ull;

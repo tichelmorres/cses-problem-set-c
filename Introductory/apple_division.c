@@ -1,3 +1,11 @@
+//=============================================================================
+// Copyright (C) 2026 Michel Torres.  All rights reserved.
+//
+// File: apple_division.c
+//
+// Link: https://cses.fi/problemset/task/1623
+//=============================================================================
+
 #include <stdio.h>
 
 #define INF 1000000000000000000LL

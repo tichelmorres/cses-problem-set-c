@@ -1,3 +1,11 @@
+//=============================================================================
+// Copyright (C) 2026 Michel Torres.  All rights reserved.
+//
+// File: creating_strings.c
+//
+// Link: https://cses.fi/problemset/task/1622
+//=============================================================================
+
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>

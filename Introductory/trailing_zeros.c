@@ -1,3 +1,11 @@
+//=============================================================================
+// Copyright (C) 2026 Michel Torres.  All rights reserved.
+//
+// File: trailing_zeros.c
+//
+// Link: https://cses.fi/problemset/task/1618
+//=============================================================================
+
 #include <stdio.h>
 
 typedef unsigned long long ull;

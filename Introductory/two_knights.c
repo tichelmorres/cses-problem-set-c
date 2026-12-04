@@ -1,3 +1,11 @@
+//=============================================================================
+// Copyright (C) 2026 Michel Torres.  All rights reserved.
+//
+// File: two_knights.c
+//
+// Link: https://cses.fi/problemset/task/1072
+//=============================================================================
+
 #include <stdio.h>
 #include <stdlib.h>
 

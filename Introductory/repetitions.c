@@ -1,3 +1,11 @@
+//=============================================================================
+// Copyright (C) 2026 Michel Torres.  All rights reserved.
+//
+// File: repetitions.c
+//
+// Link: https://cses.fi/problemset/task/1069
+//=============================================================================
+
 #include <stdio.h>
 #include <string.h>
 

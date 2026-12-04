@@ -1,3 +1,11 @@
+//=============================================================================
+// Copyright (C) 2026 Michel Torres.  All rights reserved.
+//
+// File: gray_code.c
+//
+// Link: https://cses.fi/problemset/task/2205
+//=============================================================================
+
 #include <stdio.h>
 
 void print_bin(unsigned int val, int columns) {
