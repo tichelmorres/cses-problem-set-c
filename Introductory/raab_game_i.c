@@ -1,5 +1,5 @@
 //=============================================================================
-// Copyright (C) 2026 Michel Torres.  All rights reserved.
+// Copyright (C) 2026 Michel Torres.
 //
 // File: raab_game_i.c
 //

@@ -1,5 +1,5 @@
 //=============================================================================
-// Copyright (C) 2026 Michel Torres.  All rights reserved.
+// Copyright (C) 2026 Michel Torres.
 //
 // File: increasing_array.c
 //
