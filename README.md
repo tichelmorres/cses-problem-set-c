@@ -1,4 +1,4 @@
-`Current progress: [19/400]`
+`Current progress: [20/400]`
 
 # CSES Problem Set Solutions in Pure C
 
@@ -29,6 +29,7 @@ The [CSES Problem Set](https://cses.fi/problemset/) is a well-known collection o
 - [Raab Game I](Introductory/raab_game_i.c)
 - [Mex Grid Construction](Introductory/mex_grid_construction.c)
 - [Knight Moves Grid](Introductory/knight_moves_grid.c)
+- [Grid Coloring I](Introductory/grid_coloring_i.c)
 
 > NOTICE: All solutions in this repository were written entirely by hand. This project has a strict **NO AI** policy. Also, since this repo is a record of my learning process, many solutions are far from optimal.
 
