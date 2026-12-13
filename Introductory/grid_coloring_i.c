@@ -19,7 +19,7 @@ void read_grid(int n, int m, char grid[n][m]) {
 }
 
 int find(char colors[4], char c) {
-    if(colors[0] == c) return 0;
+    if(colors[0] == c)      return 0;
     else if(colors[1] == c) return 1;
     else if(colors[2] == c) return 2;
     /* else */              return 3;    
