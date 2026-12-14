@@ -1,5 +1,3 @@
-`Current progress: [21/400]`
-
 # CSES Problem Set Solutions in Pure C
 
 The [CSES Problem Set](https://cses.fi/problemset/) is a well-known collection of problems designed to help programmers (especially those learning dynamic programming) improve their logical thinking, mathematical toolkit, and overall competitive programming (CP) experience. It offers problems at many levels, from introductory to advanced.
@@ -8,6 +6,7 @@ The [CSES Problem Set](https://cses.fi/problemset/) is a well-known collection o
 
 ## Summary
 
+`2026年12月14日 [24/24]`
 ### Introductory Problems
 - [Weird Algorithm](Introductory/weird_algorithm.c)
 - [Missing Number](Introductory/missing_number.c)
@@ -31,6 +30,12 @@ The [CSES Problem Set](https://cses.fi/problemset/) is a well-known collection o
 - [Knight Moves Grid](Introductory/knight_moves_grid.c)
 - [Grid Coloring I](Introductory/grid_coloring_i.c)
 - [Digit Queries](Introductory/digit_queries.c)
+- [String Reorder](Introductory/string_reorder.c)
+- [Grid Path Description](Introductory/grid_path_description.c)
+
+`2026年12月14日 [01/35]`
+### Searching and Sorting
+- [Distinct Numbers](Searching-and-Sorting/distinct_numbers.c)
 
 > NOTICE: All solutions in this repository were written entirely by hand. This project has a strict **NO AI** policy. Also, since this repo is a record of my learning process, many solutions are far from optimal.
 
