@@ -33,9 +33,10 @@ The [CSES Problem Set](https://cses.fi/problemset/) is a well-known collection o
 - [String Reorder](Introductory/string_reorder.c)
 - [Grid Path Description](Introductory/grid_path_description.c)
 
-`2026年12月14日 [01/35]`
+`2026年12月15日 [02/35]`
 ### Searching and Sorting
 - [Distinct Numbers](Searching-and-Sorting/distinct_numbers.c)
+- [Apartments](Searching-and-Sorting/apartments.c)
 
 > NOTICE: All solutions in this repository were written entirely by hand. This project has a strict **NO AI** policy. Also, since this repo is a record of my learning process, many solutions are far from optimal.
 
